@@ -1,0 +1,121 @@
+
+
+Playlist app · HTML
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Favourite Songs — Playlist</title>
+<link rel="stylesheet" href="playlist.css">
+
+<body>
+ 
+<!-- Sidebar -->
+<div class="sidebar">
+  <div class="nav-item active"><span class="ic">🏠</span> Home</div>
+  <div class="nav-item"><span class="ic">🔍</span> Search</div>
+  <div class="nav-item"><span class="ic">📚</span> Library</div>
+  <div class="nav-item"><span class="ic">💎</span> Premium</div>
+ 
+  <div class="section-label">PLAYLISTS</div>
+  <div id="playlistNav"></div>
+ 
+  <button class="new-playlist" onclick="addPlaylist()"><span class="ic">＋</span> New Playlist</button>
+ 
+  <div class="user-row">
+    <div class="avatar"></div>
+    <div class="name" id="userName">You</div>
+  </div>
+</div>
+ 
+<!-- Main -->
+<div class="main">
+  <div class="content">
+    <div class="header-row">
+      <div class="cover-grid">
+        <div class="c1"></div>
+        <div class="c2"></div>
+        <div class="c3"></div>
+        <div class="c4"></div>
+      </div>
+      <div class="header-info">
+        <div class="eyebrow">PLAYLIST</div>
+        <h1 id="plTitle">Favourite Songs</h1>
+        <div class="meta" id="plMeta">0 songs</div>
+        <div class="action-row">
+          <button class="play-all" onclick="togglePlay()"><span id="playAllIcon">▶</span> <span id="playAllText">Play All</span></button>
+          <button class="icon-btn" id="likeBtn" onclick="toggleLikePlaylist()">♥</button>
+          <button class="icon-btn" title="Download">⬇</button>
+          <button class="icon-btn" title="More">⋯</button>
+        </div>
+      </div>
+    </div>
+ 
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>TITLE</th>
+          <th></th>
+          <th>ARTIST</th>
+          <th class="time">⏱</th>
+          <th class="opt"></th>
+        </tr>
+      </thead>
+      <tbody id="trackBody"></tbody>
+    </table>
+ 
+    <div class="add-track-row">
+      <input id="addTitle" type="text" placeholder="Song title">
+      <input id="addArtist" type="text" placeholder="Artist">
+      <input id="addUrl" type="text" placeholder="Audio URL (mp3 link)">
+      <button onclick="addTrack()">+ Add Song</button>
+    </div>
+  </div>
+ 
+  <!-- Player bar -->
+  <div class="player-bar">
+    <div class="now">
+      <div class="now-thumb" id="nowThumb" style="background: linear-gradient(160deg,#241a4a,#6a4bcf 60%,#c98b3f);"></div>
+      <div class="now-text">
+        <div class="t" id="nowTitle">—</div>
+        <div class="a" id="nowArtist">—</div>
+      </div>
+    </div>
+ 
+    <div class="player-center">
+      <div class="transport">
+        <button title="Shuffle" id="shuffleBtn" onclick="toggleShuffle()">🔀</button>
+        <button title="Previous" onclick="prevTrack()">⏮</button>
+        <button class="play-pill" id="playBtn" onclick="togglePlay()">▶</button>
+        <button title="Next" onclick="nextTrack()">⏭</button>
+        <button title="Repeat" id="repeatBtn" onclick="toggleRepeat()">🔁</button>
+      </div>
+      <div class="seek-row">
+        <span id="curTime">0:00</span>
+        <div class="seek-bar" id="seekBar" onclick="seek(event)">
+          <div class="seek-fill" id="seekFill"></div>
+        </div>
+        <span id="durTime">0:00</span>
+      </div>
+    </div>
+ 
+    <div class="player-right">
+      <span title="Queue">📃</span>
+      <div class="vol-row">
+        <span>🔊</span>
+        <div class="vol-bar" id="volBar" onclick="setVolume(event)">
+          <div class="vol-fill" id="volFill"></div>
+        </div>
+      </div>
+      <span title="Fullscreen">⛶</span>
+    </div>
+  </div>
+ 
+  <audio id="audio"></audio>
+</div>
+ 
+ <script src="playlist.js"></script>
+</body>
+</html>
+ 

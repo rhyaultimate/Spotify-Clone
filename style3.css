@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: brown;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.login-container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.login-card{
+    width: 380px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 36px 32px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+.logo{
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.logo img{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.Heading{
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.Heading h4{
+    text-align: center;
+    font-size:22px ;
+    margin-bottom: 6px;
+    color: #221b30;
+}
+
+.Heading p{
+    font-size: 14px;
+    color: #7a7a7a;
+    text-align: center;
+}
+
+.input-group{
+    margin-bottom: 18px;
+}
+
+.input-group label{
+    display: block;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.input-group input{
+    width: 300px;
+    padding: 11px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    font-weight: 400;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus{
+    border-color: #f2a65a;
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box input{
+    padding-right: 40px;
+}
+
+.password-box span{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+    align-items: center;
+}
+
+.login-option{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    font-size: 13px;
+    gap: 6px;
+}
+
+.check-box{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #555;
+
+}
+
+.login-option a{
+    color: #f2a65a;
+    text-decoration: none;
+}
+
+.login-option a:hover{
+    text-decoration: underline;
+
+}
+
+.login-btn{
+    width: 100%;
+    padding: 12px;
+    background: #f2a65a;
+    color: #221b30;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    /* transition: background0.2s, transform 0.15s; */
+    transition: transform 0.15s;
+    cursor: pointer;
+    
+}
+
+.login-btn:hover{
+    background: #e0954b;
+    transform: translateY(-1px);
+}
+
+.or{
+    text-align: center;
+    margin: 22px 0;
+    position: relative;
+    color: #999;
+    font-size: 13px;
+}
+
+.or::before,
+.or::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #ddd;
+
+}
+
+.or::before{
+    left:0;
+}
+
+.or::after{
+    right: 0;
+}
+
+.sign-up{
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.sign-up a{
+    color:#f2a65a;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.sign-up a:hover{
+    text-decoration: underline;
+}

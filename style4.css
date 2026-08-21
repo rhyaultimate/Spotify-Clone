@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:brown;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+}
+
+.signup-container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signup-card{
+    width: 380px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 36px 32px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+.logo{
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.logo img{
+    height: 70px;
+    width: 70px;
+    object-fit: contain;
+}
+
+.Heading{
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.Heading h4{
+    text-align: center;
+    font-size:22px ;
+    margin-bottom: 6px;
+    color: #221b30;
+}
+
+.Heading p{
+    font-size: 14px;
+    color: #7a7a7a;
+    text-align: center;
+}
+
+.input-group{
+    margin-bottom: 18px;
+}
+
+.input-group label{
+    display: block;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.input-group input{
+    width: 300px;
+    padding: 11px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    font-weight: 400;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus{
+    border-color: #f2a65a;
+}
+
+.password {
+    position: relative;
+}
+
+.password input{
+    padding-right: 40px;
+}
+
+.signup-btn{
+    width: 100%;
+    padding: 12px;
+    background: #f2a65a;
+    color: #221b30;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    /* transition: background0.2s, transform 0.15s; */
+    transition: transform 0.15s;
+    cursor: pointer;
+    
+}
+
+.signup-btn:hover{
+    background: #e0954b;
+    transform: translateY(-1px);
+}
+
